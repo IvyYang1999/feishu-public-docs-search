@@ -59,6 +59,7 @@ npx skills add IvyYang1999/feishu-public-docs-search
 - 网站：[feisou.app](https://feisou.app)，也可以在网页上直接搜；[精选的公开飞书知识库](https://feisou.app/kb)。
 - 飞搜只收录已经公开分享的飞书文档，文档归原作者所有，结果都链接回飞书原文。
 - 问题和建议：在这个仓库提 issue。
+- 隐私政策：[feisou.app/privacy](https://feisou.app/privacy)（搜索词会发到飞搜服务器处理，搜索和调用记录保存 12 个月）。
 
 ## 许可
 
