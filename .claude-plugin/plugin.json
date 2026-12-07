@@ -1,0 +1,14 @@
+{
+  "name": "feishu-public-docs-search",
+  "description": "Search Feishu (Lark) documents and knowledge bases that others have published publicly, and answer questions from them with links. 搜索互联网上公开分享的飞书文档和知识库。",
+  "version": "1.3.1",
+  "author": {
+    "name": "FeiSou",
+    "url": "https://feisou.app"
+  },
+  "homepage": "https://feisou.app/guide",
+  "repository": "https://github.com/IvyYang1999/feishu-public-docs-search",
+  "license": "MIT",
+  "keywords": ["feishu", "lark", "飞书", "飞书知识库", "search", "knowledge-base"],
+  "skills": ["./"]
+}

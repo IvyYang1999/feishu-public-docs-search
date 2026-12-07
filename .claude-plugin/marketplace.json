@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "feishu-public-docs-search",
+  "owner": {
+    "name": "FeiSou",
+    "url": "https://feisou.app"
+  },
+  "description": "Install the FeiSou skill (search public Feishu docs) as a Claude plugin.",
+  "plugins": [
+    {
+      "name": "feishu-public-docs-search",
+      "source": "./",
+      "description": "Search Feishu (Lark) documents and knowledge bases that others have published publicly, and answer questions from them with links. 搜索互联网上公开分享的飞书文档和知识库。",
+      "license": "MIT",
+      "keywords": ["feishu", "lark", "飞书", "飞书知识库", "search", "knowledge-base"]
+    }
+  ]
+}
