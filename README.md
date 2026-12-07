@@ -37,10 +37,18 @@ npx skills add IvyYang1999/feishu-public-docs-search
 请帮我安装飞搜 Skill（搜索公开的飞书文档）：https://feisou.app/skill/feishu-public-docs-search.md
 ```
 
+也可以只接飞搜的 MCP 服务（不装 Skill）：地址 `https://feisou.app/mcp`，请求头 `Authorization: Bearer <你的 API Key>`。例如 Claude Code：
+
+```bash
+claude mcp add --transport http feisou https://feisou.app/mcp --header "Authorization: Bearer <你的 API Key>"
+```
+
+MCP 提供四个只读工具：`search_feishu_docs`（搜索）、`read_feishu_doc`（读正文）、`answer_from_feishu_docs`（基于原文回答）、`get_usage`（查额度）。
+
 ## 准备 API Key
 
 1. 在[飞搜控制台](https://feisou.app/dashboard)用邮箱或 Google 登录，创建 API Key。每个账户每天 6 次免费调用，没搜到内容的调用不扣额度。
-2. 用本地的凭据管理器把 Key 放进环境变量 `FEISOU_API_KEY`。不要把 Key 写进聊天、截图或提交进 Git。
+2. 用 Claude Code 插件安装时，会提示填写 Key（存进系统的凭据存储，插件里的 MCP 服务用它）。单独用 Skill 时，用本地的凭据管理器把 Key 放进环境变量 `FEISOU_API_KEY`。不要把 Key 写进聊天、截图或提交进 Git。
 
 ## 用法举例
 

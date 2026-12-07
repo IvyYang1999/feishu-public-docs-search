@@ -1,7 +1,7 @@
 {
   "name": "feishu-public-docs-search",
   "description": "Search Feishu (Lark) documents and knowledge bases that others have published publicly, read their full text, find recent ones, and answer questions from them with links. 搜索互联网上公开分享的飞书文档和知识库，读正文，只看最近发布的。",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "author": {
     "name": "FeiSou",
     "url": "https://feisou.app"
@@ -9,5 +9,14 @@
   "homepage": "https://feisou.app/guide",
   "repository": "https://github.com/IvyYang1999/feishu-public-docs-search",
   "license": "MIT-0",
-  "keywords": ["feishu", "lark", "飞书", "飞书知识库", "search", "knowledge-base"]
+  "keywords": ["feishu", "lark", "飞书", "飞书知识库", "search", "knowledge-base", "mcp"],
+  "userConfig": {
+    "feisou_api_key": {
+      "type": "string",
+      "title": "FeiSou API key",
+      "description": "Your FeiSou API key (starts with fs_). Create one at https://feisou.app/dashboard. 在飞搜控制台创建的 API Key。",
+      "sensitive": true,
+      "required": true
+    }
+  }
 }

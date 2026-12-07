@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "feisou": {
+      "type": "http",
+      "url": "https://feisou.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.feisou_api_key}"
+      }
+    }
+  }
+}

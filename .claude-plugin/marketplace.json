@@ -5,7 +5,7 @@
     "name": "FeiSou",
     "url": "https://feisou.app"
   },
-  "description": "Install the FeiSou skill (search public Feishu docs) as a Claude plugin.",
+  "description": "The FeiSou skill and MCP server (search public Feishu docs) as a Claude plugin.",
   "plugins": [
     {
       "name": "feishu-public-docs-search",
