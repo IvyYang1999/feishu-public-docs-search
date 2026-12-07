@@ -8,6 +8,6 @@
   },
   "homepage": "https://feisou.app/guide",
   "repository": "https://github.com/IvyYang1999/feishu-public-docs-search",
-  "license": "MIT",
+  "license": "MIT-0",
   "keywords": ["feishu", "lark", "飞书", "飞书知识库", "search", "knowledge-base"]
 }

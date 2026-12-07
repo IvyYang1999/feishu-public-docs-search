@@ -62,4 +62,4 @@ npx skills add IvyYang1999/feishu-public-docs-search
 
 ## 许可
 
-[MIT](LICENSE)
+[MIT-0](LICENSE)
