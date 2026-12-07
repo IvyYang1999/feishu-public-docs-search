@@ -2,10 +2,18 @@
 name: feishu-public-docs-search
 description: >-
   Search Feishu (Lark) documents and knowledge bases that other people have published publicly on the internet (tutorials, course notes, prompt collections, community wikis), read their full text, find recently published ones, and answer questions from them with links to the originals. 搜索互联网上别人公开分享的飞书文档和飞书知识库，读取公开文档的正文，只看最近发布的，也可以基于这些文档回答问题并给出原文链接。Use when the user wants public Feishu docs or knowledge bases on a topic, wants to read a public Feishu doc that opens to a login page, or wants what was published recently, e.g. 找公开的飞书知识库, 有没有讲某个主题的飞书文档, 飞书上的教程, 最近一周的新文档, 飞搜, feisou. Not for the user's own Feishu workspace: it cannot see private or company documents and cannot read, edit or send anything in the user's account; use the Feishu CLI (lark-cli) or a Feishu MCP server for that.
-version: 1.4.1
+version: 1.4.2
 author: FeiSou
 Install: https://feisou.app/skill/feishu-public-docs-search.md
 Source: https://github.com/IvyYang1999/feishu-public-docs-search
+metadata:
+  openclaw:
+    requires:
+      env:
+        - FEISOU_API_KEY
+      bins:
+        - curl
+    primaryEnv: FEISOU_API_KEY
 ---
 
 # 飞搜：搜索公开的飞书文档
