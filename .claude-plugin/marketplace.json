@@ -10,7 +10,7 @@
     {
       "name": "feishu-public-docs-search",
       "source": "./",
-      "description": "Search Feishu (Lark) documents and knowledge bases that others have published publicly, and answer questions from them with links. 搜索互联网上公开分享的飞书文档和知识库。",
+      "description": "Search Feishu (Lark) documents and knowledge bases that others have published publicly, read their full text, find recent ones, and answer questions from them with links. 搜索互联网上公开分享的飞书文档和知识库，读正文，只看最近发布的。",
       "license": "MIT",
       "keywords": ["feishu", "lark", "飞书", "飞书知识库", "search", "knowledge-base"]
     }
