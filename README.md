@@ -52,7 +52,7 @@ npx skills add IvyYang1999/feishu-public-docs-search
 - 「最近一周飞书上有哪些讲 AI Agent 的新文档？」
 - 「读一下这篇公开的飞书文档，帮我总结要点：<链接>」
 
-接口说明、返回字段和额度规则都在 [SKILL.md](SKILL.md) 和[飞搜使用指南](https://feisou.app/guide)里。
+接口说明、返回字段和额度规则都在 [SKILL.md](skills/feishu-public-docs-search/SKILL.md) 和[飞搜使用指南](https://feisou.app/guide)里。
 
 ## 其他
 
